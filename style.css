@@ -1,0 +1,37 @@
+body {
+  background-color: azure;
+}
+#main {
+  text-align: center;
+  margin: 50px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-around;
+  height: 600px;
+}
+#card {
+  background-color: aquamarine;
+  width: fit-content;
+  padding: 10px;
+  position: absolute;
+  top: 20%;
+  z-index: 1;
+  display: none;
+  font-size: 20px;
+}
+#btn {
+  position: relative;
+  object-fit: cover;
+}
+button {
+  background-color: rgb(255, 134, 47);
+  font-weight: bold;
+  font-family: sans-serif;
+  padding: 10px 20px;
+  border-radius: 15px;
+  position: relative;
+}
+#btn:hover + #card {
+  display: inline;
+}
